@@ -1,0 +1,15 @@
+/* TEAM */
+Organization: F9XR Team
+Site: https://f9xr.org/
+Contact: https://f9xr.org/pages/contact.html
+Location: India
+
+/* SITE */
+Product: XYZ & Associates — CA / ICAI-Compliance Website Template (DEMO)
+Description: A demonstration, informational website template for CA / CS / CMA practices in India.
+Standards: HTML5, CSS3, JavaScript (ES6)
+Components: Font Awesome 6 (cdnjs)
+Language: English (en-IN)
+Doctype: HTML5
+Note: DEMO ONLY — this is not an actual Chartered Accountancy firm.
+Last update: 2026-10-11

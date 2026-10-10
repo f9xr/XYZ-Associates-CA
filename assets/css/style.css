@@ -1341,3 +1341,63 @@ button:focus-visible {
     .vc-4 { border-bottom-right-radius: var(--radius-lg); }
     section { padding: 60px 0; }
 }
+
+
+/* ------------------------------------------------------------------
+   Demo / Showcase Banner
+------------------------------------------------------------------ */
+.demo-banner {
+    background: #B45309;
+    color: #ffffff;
+    font-size: 0.86rem;
+    line-height: 1.45;
+    border-bottom: 2px solid #7C2D12;
+}
+.demo-banner-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px 0;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.demo-banner p { margin: 0; }
+.demo-banner strong { color: #FEF3C7; }
+.demo-banner a { color: #ffffff; text-decoration: underline; font-weight: 600; }
+.demo-banner a:hover { color: #FEF3C7; }
+.demo-badge {
+    display: inline-block;
+    background: #ffffff;
+    color: #B45309;
+    font-weight: 800;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    padding: 3px 8px;
+    border-radius: 999px;
+    flex-shrink: 0;
+}
+@media (max-width: 600px) {
+    .demo-banner { font-size: 0.78rem; }
+    .demo-banner-inner { padding: 8px 12px; }
+}
+
+
+/* Sitemap page */
+.sitemap-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 28px;
+    margin-top: 40px;
+}
+.sitemap-card {
+    background: var(--white);
+    border: 1px solid rgba(28,63,58,0.12);
+    border-radius: var(--radius-md);
+    padding: 26px;
+}
+.sitemap-card h3 { color: var(--primary-dark); margin-bottom: 14px; font-size: 1.15rem; }
+.sitemap-card ul { list-style: none; padding: 0; margin: 0; }
+.sitemap-card li { margin-bottom: 10px; }
+.sitemap-card a { color: #444; text-decoration: none; }
+.sitemap-card a:hover { color: var(--primary-dark); text-decoration: underline; }

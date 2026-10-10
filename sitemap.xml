@@ -2,49 +2,55 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://f9xr.org/XYZ-Associates-CA/</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://f9xr.org/XYZ-Associates-CA/about.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <loc>https://f9xr.org/XYZ-Associates-CA/pages/about.html</loc>
+    <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://f9xr.org/XYZ-Associates-CA/services.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <loc>https://f9xr.org/XYZ-Associates-CA/pages/services.html</loc>
+    <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://f9xr.org/XYZ-Associates-CA/due-dates.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <loc>https://f9xr.org/XYZ-Associates-CA/pages/due-dates.html</loc>
+    <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://f9xr.org/XYZ-Associates-CA/contact.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <loc>https://f9xr.org/XYZ-Associates-CA/pages/contact.html</loc>
+    <lastmod>2026-10-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://f9xr.org/XYZ-Associates-CA/disclaimer.html</loc>
-    <lastmod>2026-10-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://f9xr.org/XYZ-Associates-CA/privacy.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <loc>https://f9xr.org/XYZ-Associates-CA/pages/sitemap.html</loc>
+    <lastmod>2026-10-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://f9xr.org/XYZ-Associates-CA/terms.html</loc>
-    <lastmod>2026-10-10</lastmod>
+    <loc>https://f9xr.org/XYZ-Associates-CA/pages/disclaimer.html</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://f9xr.org/XYZ-Associates-CA/pages/privacy.html</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://f9xr.org/XYZ-Associates-CA/pages/terms.html</loc>
+    <lastmod>2026-10-11</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
