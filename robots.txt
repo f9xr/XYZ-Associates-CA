@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xyzassociatesca.com/sitemap.xml
+Sitemap: https://f9xr.org/sitemap.xml

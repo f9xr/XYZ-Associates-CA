@@ -1,0 +1,23 @@
+{
+    "name": "XYZ & Associates",
+    "short_name": "XYZ & Associates",
+    "description": "Chartered Accountants and professional advisory firm offering audit, taxation, GST, ROC compliance and corporate advisory services across India.",
+    "lang": "en-IN",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#1C3F3A",
+    "icons": [
+        {
+            "src": "/assets/img/favicon-32.png",
+            "sizes": "32x32",
+            "type": "image/png"
+        },
+        {
+            "src": "/assets/img/apple-touch-icon.png",
+            "sizes": "180x180",
+            "type": "image/png"
+        }
+    ]
+}
