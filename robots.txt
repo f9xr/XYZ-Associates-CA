@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://f9xr.org/sitemap.xml
+Sitemap: https://f9xr.org/XYZ-Associates-CA/sitemap.xml
